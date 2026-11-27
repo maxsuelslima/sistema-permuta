@@ -317,7 +317,7 @@ const LinhaTabela: FC<{
                         {tipo === 'dispensa'
                             ? 'D'
                             : tipo !== 'folga'
-                              ? index + 1
+                              ? tipo === 'folgaEstranha' ? 'X' : index + 1
                               : null}
                     </CelulaTabela>
                 );
