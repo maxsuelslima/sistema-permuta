@@ -379,6 +379,12 @@ const efetivo: Record<string, Militar> = {
         matricula: '726117-9',
         patente: '1',
     },
+    '726226-4': {
+        name: 'BEATRIZ LIMA',
+        id: '726226-4',
+        matricula: '726226-4',
+        patente: '1',
+    },
 };
 
 export default efetivo;
